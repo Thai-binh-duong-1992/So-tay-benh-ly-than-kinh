@@ -11,7 +11,7 @@ Tài liệu hỗ trợ cho bác sĩ, không thay cho đánh giá lâm sàng. Ch�
 ## Tệp
 
 - `index.html`: toàn bộ nội dung và công cụ
-- `sw.js`: lưu để đọc khi mất mạng. Mỗi lần cập nhật phải tăng tên bộ nhớ đệm (`than-kinh-v4`, `v5`...)
+- `sw.js`: lưu để đọc khi mất mạng. Mỗi lần cập nhật phải tăng tên bộ nhớ đệm (`than-kinh-v5`, `v6`...)
 - `manifest.webmanifest`, `icon-192.png`, `icon-512.png`: cài lên màn hình chính
 
 `index.html` được dựng từ mã nguồn (`build.py`, `web.py`), không sửa tay.
